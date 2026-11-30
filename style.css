@@ -1,0 +1,601 @@
+* {
+    font-family: Comfortaa;
+}
+
+:root {
+  --bg-color: #ffffff;
+  --text-color: #1a1a1a;
+  --btn-bg: #e0e0e0;
+  --btn-text: #000000;
+}
+
+[data-theme="dark"] {
+  --bg-color: #121212;
+  --text-color: #f5f5f5;
+  --btn-bg: #333333;
+  --btn-text: #ffffff;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+button {
+  background-color: var(--btn-bg);
+  color: var(--btn-text);
+  border: none;
+  padding: 10px 16px;
+  cursor: pointer;
+  border-radius: 5px;
+  margin-top: 135px;
+  margin-left: 1305px;
+  overflow: hidden;
+    background-color: #e85d9e;
+    background-image:
+        radial-gradient(
+            circle,
+            rgba(255,255,255,0.65) 15%,
+            rgba(255,255,255,0.2) 28%,
+            transparent 45%
+        );
+    background-size: 20px 20px;
+}
+
+.stud-button::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        180deg,
+        rgba(255,255,255,0.65) 0%,
+        rgba(255,255,255,0.2) 20%,
+        transparent 48%,
+        rgba(255,255,255,0.08) 100%
+    );
+
+    pointer-events: none;
+}
+
+.stud-button:hover::after {
+    background: linear-gradient(
+        110deg,
+        transparent 20%,
+        rgba(255,255,255,0.6) 45%,
+        transparent 70%
+    );
+}
+
+.roll {
+    background-color: green;
+    display: flex;
+    justify-content: center;
+    margin-left: 606px;
+    margin-top: 20px;
+    font-size: 50px;
+}
+
+.title {
+    font-size: 50px;
+    text-align: center;
+    font-weight: 1500;
+}
+
+.lion_text {
+    font-size: 20px;
+    margin-left: 50px;
+    margin-bottom: -4px;
+}
+
+.uncommon {
+    font-size: 10px;
+    margin-left: 45px;
+    margin-bottom: -10px;
+    color: greenyellow;
+}
+
+.lion_head {
+    font-size: 40px;
+    margin-top: 20px;
+    margin-left: 50px;
+    margin-bottom: 0px;
+}
+
+.lion_rarity {
+    font-size: 10px;
+    margin-top: 17px;
+    margin-left: 50px;
+}
+
+.giraffe_text {
+    font-size: 20px;
+    margin-left: 50px;
+    margin-bottom: -4px;
+}
+
+.common {
+    font-size: 10px;
+    margin-left: 45px;
+    margin-bottom: -10px;
+    color: rgb(244, 235, 64);
+}
+
+.giraffe_head {
+    font-size: 40px;
+    margin-top: 20px;
+    margin-left: 50px;
+    margin-bottom: 0px;
+}
+
+.giraffe_rarity {
+    font-size: 10px;
+    margin-top: 17px;
+    margin-left: 50px;
+}
+
+.monkey_text {
+    font-size: 20px;
+    margin-left: 50px;
+    margin-bottom: -4px;
+}
+
+.rare {
+    font-size: 10px;
+    margin-left: 45px;
+    margin-bottom: -10px;
+    color: rgb(5, 197, 235);
+}
+
+.monkey_head {
+    font-size: 40px;
+    margin-top: 20px;
+    margin-left: 50px;
+    margin-bottom: 0px;
+}
+
+.monkey_rarity {
+    font-size: 10px;
+    margin-top: 17px;
+    margin-left: 50px;
+}
+
+.donkey_text {
+    font-size: 20px;
+    margin-left: 50px;
+    margin-bottom: -4px;
+}
+
+.epic {
+    font-size: 10px;
+    margin-left: 45px;
+    margin-bottom: -10px;
+    color: rgb(86, 9, 239);
+}
+
+.donkey_head {
+    font-size: 40px;
+    margin-top: 20px;
+    margin-left: 50px;
+    margin-bottom: 0px;
+}
+
+.donkey_rarity {
+    font-size: 10px;
+    margin-top: 17px;
+    margin-left: 50px;
+}
+
+.wolf_text {
+    font-size: 20px;
+    margin-left: 50px;
+    margin-bottom: -4px;
+}
+
+.legendary {
+    font-size: 10px;
+    margin-left: 45px;
+    margin-bottom: -10px;
+    color: rgb(156, 148, 0);
+}
+
+.wolf_head {
+    font-size: 40px;
+    margin-top: 20px;
+    margin-left: 50px;
+    margin-bottom: 0px;
+}
+
+.wolf_rarity {
+    font-size: 10px;
+    margin-top: 17px;
+    margin-left: 50px;
+}
+
+.bear_text {
+    font-size: 20px;
+    margin-left: 50px;
+    margin-bottom: -4px;
+}
+
+.legendary {
+    font-size: 10px;
+    margin-left: 45px;
+    margin-bottom: -10px;
+}
+
+.bear_head {
+    font-size: 40px;
+    margin-top: 20px;
+    margin-left: 50px;
+    margin-bottom: 0px;
+}
+
+.bear_rarity {
+    font-size: 10px;
+    margin-top: 17px;
+    margin-left: 50px;
+}
+
+.ice-bear_text {
+    font-size: 20px;
+    margin-left: 50px;
+    margin-bottom: -4px;
+}
+
+.unfathomable {
+    font-size: 10px;
+    margin-left: 45px;
+    margin-bottom: -10px;
+    color: rgb(0, 255, 0);
+}
+
+.ice-bear_head {
+    font-size: 40px;
+    margin-top: 20px;
+    margin-left: 50px;
+    margin-bottom: 0px;
+}
+
+.ice-bear_rarity {
+    font-size: 10px;
+    margin-top: 17px;
+    margin-left: 50px;
+}
+
+.penguin_text {
+    font-size: 20px;
+    margin-left: 50px;
+    margin-bottom: -4px;
+}
+
+.unfathomable {
+    font-size: 10px;
+    margin-left: 45px;
+    margin-bottom: -10px;
+}
+
+.penguin_head {
+    font-size: 40px;
+    margin-top: 20px;
+    margin-left: 50px;
+    margin-bottom: 0px;
+}
+
+.penguin_rarity {
+    font-size: 10px;
+    margin-top: 17px;
+    margin-left: 50px;
+}
+
+.turtle_text {
+    font-size: 20px;
+    margin-left: 50px;
+    margin-bottom: -4px;
+}
+
+.transcendent {
+    font-size: 10px;
+    margin-left: 45px;
+    margin-bottom: -10px;
+    color: rgb(191, 0, 255);
+}
+
+.turtle_head {
+    font-size: 40px;
+    margin-top: 20px;
+    margin-left: 50px;
+    margin-bottom: 0px;
+}
+
+.turtle_rarity {
+    font-size: 10px;
+    margin-top: 17px;
+    margin-left: 50px;
+}
+
+.frog_text {
+    font-size: 20px;
+    margin-left: 50px;
+    margin-bottom: -4px;
+}
+
+.ineffable {
+    font-size: 10px;
+    margin-left: 45px;
+    margin-bottom: -10px;
+    color: rgb(244, 64, 64);
+}
+
+.frog_head {
+    font-size: 40px;
+    margin-top: 20px;
+    margin-left: 50px;
+    margin-bottom: 0px;
+}
+
+.frog_rarity {
+    font-size: 10px;
+    margin-top: 17px;
+    margin-left: 50px;
+}
+
+.lion {
+  display: inline-block;
+  vertical-align: top;
+  margin-right: 15px;
+  width: 110px;
+  padding: 8px 0px;
+  outline-style: solid;
+  outline-width: 3px;
+  border-radius: 10px;
+}
+
+.lion * {
+  margin: 2px 0;
+  text-align: center;
+}
+
+.giraffe {
+  display: inline-block;
+  vertical-align: top;
+  margin-right: 15px;
+  width: 110px;
+  padding: 8px 0px;
+  outline-style: solid;
+  outline-width: 3px;
+  border-radius: 10px;
+}
+
+.giraffe * {
+  margin: 2px 0;
+  text-align: center;
+}
+
+.monkey {
+  display: inline-block;
+  vertical-align: top;
+  margin-right: 15px;
+  width: 110px;
+  padding: 8px 0px;
+  outline-style: solid;
+  outline-width: 3px;
+  border-radius: 10px;
+}
+
+.monkey * {
+  margin: 2px 0;
+  text-align: center;
+}
+
+.donkey {
+  display: inline-block;
+  vertical-align: top;
+  margin-right: 15px;
+  width: 110px;
+  padding: 8px 0px;
+  outline-style: solid;
+  outline-width: 3px;
+  border-radius: 10px;
+}
+
+.donkey * {
+  margin: 2px 0;
+  text-align: center;
+}
+
+.wolf {
+  display: inline-block;
+  vertical-align: top;
+  margin-right: 15px;
+  width: 110px;
+  padding: 8px 0px;
+  outline-style: solid;
+  outline-width: 3px;
+  border-radius: 10px;
+}
+
+.wolf * {
+  margin: 2px 0;
+  text-align: center;
+}
+
+.bear {
+  display: inline-block;
+  vertical-align: top;
+  margin-right: 15px;
+  width: 110px;
+  padding: 8px 0px;
+  outline-style: solid;
+  outline-width: 3px;
+  border-radius: 10px;
+}
+
+.bear * {
+  margin: 2px 0;
+  text-align: center;
+}
+
+.ice-bear {
+  display: inline-block;
+  vertical-align: top;
+  margin-right: 15px;
+  width: 110px;
+  padding: 8px 0px;
+  outline-style: solid;
+  outline-width: 3px;
+  border-radius: 10px;
+}
+
+.ice-bear * {
+  margin: 2px 0;
+  text-align: center;
+}
+
+.penguin {
+  display: inline-block;
+  vertical-align: top;
+  margin-right: 15px;
+  width: 110px;
+  padding: 8px 0px;
+  outline-style: solid;
+  outline-width: 3px;
+  border-radius: 10px;
+}
+
+.penguin * {
+  margin: 2px 0;
+  text-align: center;
+}
+
+.turtle {
+  display: inline-block;
+  vertical-align: top;
+  margin-right: 15px;
+  width: 110px;
+  padding: 8px 0px;
+  outline-style: solid;
+  outline-width: 3px;
+  border-radius: 10px;
+}
+
+.turtle * {
+  margin: 2px 0;
+  text-align: center;
+}
+
+.frog {
+  display: inline-block;
+  vertical-align: top;
+  margin-right: 15px;
+  width: 110px;
+  padding: 8px 0px;
+  outline-style: solid;
+  outline-width: 3px;
+  border-radius: 10px;
+}
+
+.frog * {
+  margin: 2px 0;
+  text-align: center;
+}
+
+.roll_display {
+  margin-left: 580px;
+  width: 110px;
+  padding: 8px 30px;
+  outline-style: solid;
+  outline-width: 3px;
+  border-radius: 10px;
+  margin-top: 50px;
+}
+
+.roll_display {
+    margin: 50px auto 0;
+    width: 200px;
+    height: 150px;
+    padding: 10px;
+    outline: solid 3px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.roll_animal {
+    font-size: 65px;
+    margin: 10px;
+}
+
+.roll_result {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.roll {
+    display: block;
+    margin: 20px auto;
+    font-size: 35px;
+    cursor: pointer;
+}
+
+.roll:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.roll_counter,
+.luck_counter {
+    text-align: center;
+    font-size: 15px;
+}
+
+.rarity_animal {
+    text-align: center;
+    margin: 5px 0;
+    font-size: 15px;
+}
+
+.common {
+    color: rgb(244, 235, 64);
+}
+
+.uncommon {
+    color: greenyellow;
+}
+
+.rare {
+    color: rgb(5, 197, 235);
+}
+
+.epic {
+    color: rgb(86, 9, 239);
+}
+
+.legendary {
+    color: rgb(156, 148, 0);
+}
+
+.unfathomable {
+    color: rgb(0, 255, 0);
+}
+
+.transcendent {
+    color: rgb(191, 0, 255);
+}
+
+.ineffable {
+    color: rgb(244, 64, 64);
+}
+
+#theme-toggle {
+    position: fixed;
+    top: 717px;
+    right: 10px;
+    margin: 0;
+    z-index: 1000;
+}
+
+#background-music {
+    display: none;
+}

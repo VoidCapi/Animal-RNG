@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Animal RNG🦁</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+</head>
+<h1 class="title" >Animal RNG🦁</h1>
+<body>
+    <p>Animals you can get:</p>
+    <div class="lion">
+        <p class="lion_text">Lion</p>
+        <p class="uncommon">Uncommon</p>
+        <p class="lion_head">🦁</p>
+        <p class="lion_rarity">1 in 5</p>
+    </div>
+    <div class="giraffe">
+        <p class="giraffe_text">Giraffe</p>
+        <p class="common">Common</p>
+        <p class="giraffe_head">🦒</p>
+        <p class="giraffe_rarity">1 in 20</p>
+    </div>
+    <div class="monkey">
+        <p class="monkey_text">Monkey</p>
+        <p class="rare">Rare</p>
+        <p class="monkey_head">🐵</p>
+        <p class="monkey_rarity">1 in 50</p>
+    </div>
+    <div class="donkey">
+        <p class="donkey_text">Donkey</p>
+        <p class="epic">Epic</p>
+        <p class="donkey_head">🫏</p>
+        <p class="donkey_rarity">1 in 80</p>
+    </div>
+    <div class="wolf">
+        <p class="wolf_text">Wolf</p>
+        <p class="legendary">Legendary</p>
+        <p class="wolf_head">🐺</p>
+        <p class="wolf_rarity">1 in 100</p>
+    </div>
+    <div class="bear">
+        <p class="bear_text">Bear</p>
+        <p class="legendary">Legendary</p>
+        <p class="bear_head">🐻</p>
+        <p class="bear_rarity">1 in 170</p>
+    </div>
+    <div class="ice-bear">
+        <p class="ice-bear_text">Ice Bear</p>
+        <p class="unfathomable">Unfathomable</p>
+        <p class="ice-bear_head">🐻‍❄</p>
+        <p class="ice-bear_rarity">1 in 200</p>
+    </div>
+    <div class="penguin">
+        <p class="penguin_text">Penguin</p>
+        <p class="unfathomable">Unfathomable</p>
+        <p class="penguin_head">🐧</p>
+        <p class="penguin_rarity">1 in 240</p>
+    </div>
+    <div class="turtle">
+        <p class="turtle_text">Turtle</p>
+        <p class="transcendent">Transcendent</p>
+        <p class="turtle_head">🐢</p>
+        <p class="turtle_rarity">1 in 1000</p>
+    </div>
+    <div class="frog">
+        <p class="frog_text">Frog</p>
+        <p class="ineffable">Ineffable</p>
+        <p class="frog_head">🐸</p>
+        <p class="frog_rarity">1 in 10k</p>
+    </div>
+    <div class="roll_display">
+    <p class="roll_animal">❔</p>
+    <p class="roll_result">Press Roll</p>
+    <p class="rarity_animal"></p>
+</div>
+
+<p class="roll_counter">Rolls: 0</p>
+<p class="luck_counter">2x Luck Rolls: 0</p>
+    <button class="roll" onclick="playSound()">Roll</button>
+    <button class="theme" id="theme-toggle" onclick="playSound()">☀</button>
+    <audio id="background-music" src="1 P.M. - Animal Crossing New Leaf - Extended music - DexTray.mp3" autoplay loop></audio>
+</body>
+</html>
