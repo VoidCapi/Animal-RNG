@@ -1,14 +1,12 @@
 const toggleBtn = document.getElementById("theme-toggle");
 const htmlElement = document.documentElement;
 
-// Sounds
 const rollSound = new Audio("roll.mp3");
 const themeSound = new Audio("song.mp3");
 
 rollSound.volume = 0.3;
 themeSound.volume = 0.3;
 
-// Theme
 const savedTheme = localStorage.getItem("theme");
 const systemPrefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
 
@@ -29,7 +27,6 @@ toggleBtn.addEventListener("click", () => {
     themeSound.play();
 });
 
-// Animals
 const animals = [
     { name: "Lion", emoji: "🦁", chance: 5, rarity: "Uncommon" },
     { name: "Giraffe", emoji: "🦒", chance: 20, rarity: "Common" },
@@ -47,7 +44,6 @@ let rolls = 0;
 let luckRolls = 0;
 let isRolling = false;
 
-// Elements
 const rollButton = document.querySelector(".roll");
 const rollAnimal = document.querySelector(".roll_animal");
 const rollResult = document.querySelector(".roll_result");
@@ -55,7 +51,6 @@ const rollCounter = document.querySelector(".roll_counter");
 const luckCounter = document.querySelector(".luck_counter");
 const rarityAnimal = document.querySelector(".rarity_animal");
 
-// Random animal
 function getRandomAnimal(doubleLuck = false) {
     const totalWeight = animals.reduce((sum, animal) => {
         return sum + (1 / animal.chance) * (doubleLuck ? 2 : 1);
@@ -81,7 +76,7 @@ function roll() {
     isRolling = true;
     rollButton.disabled = true;
 
-    // Play roll sound
+
     rollSound.currentTime = 0;
     rollSound.play();
 
@@ -117,7 +112,7 @@ function roll() {
         animationTime += delay;
 
         if (animationTime < 2000) {
-            delay += 15;
+            delay += 6;
             setTimeout(animate, delay);
         } else {
             rollAnimal.textContent = result.emoji;
