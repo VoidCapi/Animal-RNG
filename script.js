@@ -161,3 +161,14 @@ function playSound() {
     clickSound.currentTime = 0;
     clickSound.play().catch(() => {});
 }
+
+const backgroundMusic = new Audio("/music.mp3");
+
+backgroundMusic.loop = true;
+backgroundMusic.volume = 0.2;
+
+document.addEventListener("click", function startMusic() {
+    backgroundMusic.play().catch(error => {
+        console.log("Music error:", error);
+    });
+}, { once: true });
