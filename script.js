@@ -3,7 +3,7 @@ const htmlElement = document.documentElement;
 
 // Sounds
 const rollSound = new Audio("roll.mp3");
-const themeSound = new Audio("theme.mp3");
+const themeSound = new Audio("song.mp3");
 
 rollSound.volume = 0.3;
 themeSound.volume = 0.3;
