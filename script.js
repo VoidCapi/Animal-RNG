@@ -1,32 +1,12 @@
-
 const toggleBtn = document.getElementById("theme-toggle");
 const htmlElement = document.documentElement;
 
 // Sounds
-const rollSound = new Audio("/roll.mp3");
-const themeSound = new Audio("/theme.mp3");
-const clickSound = new Audio("/click.mp3");
-
-// Background music
-const backgroundMusic = new Audio("/music.mp3");
-
-backgroundMusic.loop = true;
-backgroundMusic.volume = 0.2;
+const rollSound = new Audio("roll.mp3");
+const themeSound = new Audio("theme.mp3");
 
 rollSound.volume = 0.3;
 themeSound.volume = 0.3;
-clickSound.volume = 0.3;
-
-// Start music after first user interaction
-function startMusic() {
-    backgroundMusic.play().catch(error => {
-        console.log("Music could not play:", error);
-    });
-
-    document.removeEventListener("click", startMusic);
-}
-
-document.addEventListener("click", startMusic);
 
 // Theme
 const savedTheme = localStorage.getItem("theme");
@@ -46,7 +26,7 @@ toggleBtn.addEventListener("click", () => {
     localStorage.setItem("theme", newTheme);
 
     themeSound.currentTime = 0;
-    themeSound.play().catch(() => {});
+    themeSound.play();
 });
 
 // Animals
@@ -103,7 +83,7 @@ function roll() {
 
     // Play roll sound
     rollSound.currentTime = 0;
-    rollSound.play().catch(() => {});
+    rollSound.play();
 
     rolls++;
 
@@ -144,8 +124,7 @@ function roll() {
             rollResult.textContent = "You got a " + result.name + "!";
             rarityAnimal.textContent = result.rarity;
 
-            rarityAnimal.className =
-                "rarity_animal " + result.rarity.toLowerCase();
+            rarityAnimal.className = "rarity_animal " + result.rarity.toLowerCase();
 
             isRolling = false;
             rollButton.disabled = false;
@@ -157,18 +136,18 @@ function roll() {
 
 rollButton.addEventListener("click", roll);
 
-function playSound() {
-    clickSound.currentTime = 0;
-    clickSound.play().catch(() => {});
-}
 
-const backgroundMusic = new Audio("/music.mp3");
-
+const backgroundMusic = new Audio("music.mp3");
 backgroundMusic.loop = true;
 backgroundMusic.volume = 0.2;
 
-document.addEventListener("click", function startMusic() {
-    backgroundMusic.play().catch(error => {
-        console.log("Music error:", error);
-    });
+document.addEventListener("click", () => {
+    backgroundMusic.play();
 }, { once: true });
+
+document.getElementById("background-music").volume = 0.2;
+
+function playSound() {
+  const sound = new Audio("click.mp3");
+  sound.play();
+}
